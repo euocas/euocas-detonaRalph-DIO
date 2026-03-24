@@ -27,11 +27,3 @@ Este projeto simples, inspirado no universo de Detona Ralph, foi desenvolvido du
 1. Faça o download ou clone o repositório
 2. Localize o arquivo `index.html` na pasta principal
 3. Abra o arquivo em seu navegador
-
----
-
-## 🌐 Contato
-
-[LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)
-
-[GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white)
